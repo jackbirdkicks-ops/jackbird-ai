@@ -1,0 +1,31 @@
+[
+  { "asin": "B0B8Y1Y2FY", "title": "Samsung 32-inch HD Smart TV", "price": "12999", "rating": "4.2", "image": "https://m.media-amazon.com/images/I/81rU0zv7DYL._SX679_.jpg" },
+  { "asin": "B09B8V1LZ3", "title": "Echo Dot (5th Gen) Smart Speaker", "price": "5499", "rating": "4.4", "image": "https://m.media-amazon.com/images/I/61u48FEsG-L._SX522_.jpg" },
+  { "asin": "B08TV2P1N8", "title": "boAt Rockerz 255 Pro+ Bluetooth Headset", "price": "1499", "rating": "4.2", "image": "https://m.media-amazon.com/images/I/61u1VALn6JL._SX522_.jpg" },
+  { "asin": "B07P7J8Y3C", "title": "Prestige 3 Burner Gas Stove", "price": "3299", "rating": "4.3", "image": "https://m.media-amazon.com/images/I/71Qf1pYvZGL._SX679_.jpg" },
+  { "asin": "B0BYN4W2ZP", "title": "Redmi 12C Smartphone", "price": "8499", "rating": "4.1", "image": "https://m.media-amazon.com/images/I/81itQPVn-GL._SX679_.jpg" },
+
+  { "asin": "B0C7C8ZP2H", "title": "Samsung Galaxy M14 5G", "price": "10999", "rating": "4.1", "image": "https://m.media-amazon.com/images/I/81ZSn2rk9WL._SX679_.jpg" },
+  { "asin": "B0B8JZLQ9D", "title": "OnePlus Nord Buds CE", "price": "2299", "rating": "4.3", "image": "https://m.media-amazon.com/images/I/51RPiM4yWYL._SX522_.jpg" },
+  { "asin": "B0B8Y8M7K8", "title": "HP 15s Laptop i3 12th Gen", "price": "39990", "rating": "4.2", "image": "https://m.media-amazon.com/images/I/71vFKBpKakL._SX679_.jpg" },
+  { "asin": "B0C5N5Z1S4", "title": "Noise ColorFit Pro 4 Smartwatch", "price": "2999", "rating": "4.4", "image": "https://m.media-amazon.com/images/I/61pZx5a0lJL._SX522_.jpg" },
+  { "asin": "B0B8L3J9QK", "title": "AmazonBasics Microwave Oven", "price": "6999", "rating": "4.2", "image": "https://m.media-amazon.com/images/I/71p7K6HqZVL._SX679_.jpg" },
+
+  { "asin": "B0B8R3Z2N8", "title": "Sony WH-1000XM5 Headphones", "price": "29990", "rating": "4.6", "image": "https://m.media-amazon.com/images/I/61bK6PMOC3L._SX522_.jpg" },
+  { "asin": "B0B8H7P3X9", "title": "Dell Inspiron 3520 Laptop", "price": "45990", "rating": "4.3", "image": "https://m.media-amazon.com/images/I/71y5S8bH1xL._SX679_.jpg" },
+  { "asin": "B0B8JH6FQZ", "title": "Mi Power Bank 20000mAh", "price": "2099", "rating": "4.4", "image": "https://m.media-amazon.com/images/I/61XL1EJz3VL._SX522_.jpg" },
+  { "asin": "B0B8T7H8L4", "title": "Philips Air Fryer HD9200", "price": "9999", "rating": "4.5", "image": "https://m.media-amazon.com/images/I/71G1m2zY0WL._SX679_.jpg" },
+  { "asin": "B0B8VZP3M7", "title": "Canon PIXMA Inkjet Printer", "price": "4499", "rating": "4.2", "image": "https://m.media-amazon.com/images/I/61pKxY5X3FL._SX522_.jpg" },
+
+  { "asin": "B0B8QZ9T3N", "title": "Boat Stone 1200 Bluetooth Speaker", "price": "3999", "rating": "4.4", "image": "https://m.media-amazon.com/images/I/61w8XcKx7JL._SX522_.jpg" },
+  { "asin": "B0B8M9H2Z4", "title": "Havells Mixer Grinder 750W", "price": "3799", "rating": "4.3", "image": "https://m.media-amazon.com/images/I/71pZ9R0Z1EL._SX679_.jpg" },
+  { "asin": "B0B8LQ9P2F", "title": "Lenovo Tab M10 HD Tablet", "price": "13999", "rating": "4.1", "image": "https://m.media-amazon.com/images/I/61X7F4z5PJL._SX522_.jpg" },
+  { "asin": "B0B8ZP7X4H", "title": "Bajaj Majesty Room Heater", "price": "2999", "rating": "4.2", "image": "https://m.media-amazon.com/images/I/71F9R0x1zZL._SX679_.jpg" },
+  { "asin": "B0B8Y7T9QH", "title": "Godrej 180L Single Door Refrigerator", "price": "13490", "rating": "4.3", "image": "https://m.media-amazon.com/images/I/71N5bQZ8vJL._SX679_.jpg" },
+
+  { "asin": "B0B8R7Z9H3", "title": "IFB Front Load Washing Machine", "price": "28990", "rating": "4.4", "image": "https://m.media-amazon.com/images/I/71QKQ9Z0kXL._SX679_.jpg" },
+  { "asin": "B0B8P3Z9T7", "title": "Realme Smart TV Stick", "price": "3499", "rating": "4.3", "image": "https://m.media-amazon.com/images/I/61tYw3QZPQL._SX522_.jpg" },
+  { "asin": "B0B8FQZ9X7", "title": "Tata Sampann Toor Dal 1kg", "price": "289", "rating": "4.5", "image": "https://m.media-amazon.com/images/I/71Zy1H0x1EL._SX679_.jpg" },
+  { "asin": "B0B8H7Z9Q2", "title": "Nivea Men Face Wash", "price": "249", "rating": "4.4", "image": "https://m.media-amazon.com/images/I/61nK5Fz0qFL._SX522_.jpg" },
+  { "asin": "B0B8Z9QH7T", "title": "Philips Beard Trimmer BT3231", "price": "1799", "rating": "4.5", "image": "https://m.media-amazon.com/images/I/61F5YpQ1oQL._SX522_.jpg" }
+]

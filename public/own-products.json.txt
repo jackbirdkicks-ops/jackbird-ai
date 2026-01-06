@@ -1,0 +1,22 @@
+[
+  {
+    "id": "jb1",
+    "title": "Jackbird Wireless Earbuds",
+    "price": "1999",
+    "rating": "4.5",
+    "image": "/products/jb-earbuds.png",
+    "category": "Electronics",
+    "stock": 20,
+    "type": "own"
+  },
+  {
+    "id": "jb2",
+    "title": "Jackbird Smart Watch",
+    "price": "2499",
+    "rating": "4.3",
+    "image": "/products/jb-watch.png",
+    "category": "Wearables",
+    "stock": 15,
+    "type": "own"
+  }
+]
